@@ -1,0 +1,10 @@
+{
+	"name": "LS_POSTGREKEY",
+	"properties": {
+		"annotations": [],
+		"type": "AzureKeyVault",
+		"typeProperties": {
+			"baseUrl": "https://healthcare-caresync.vault.azure.net/"
+		}
+	}
+}
